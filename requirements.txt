@@ -1,0 +1,2 @@
+pygame>=2.1.0
+pygame-gfxdraw>=0.0.3
