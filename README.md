@@ -19,10 +19,9 @@
 ## 四、 使用方法
 ### 1. 安装依赖
 打开终端，进入项目目录，运行以下命令安装所需第三方库：
-```bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 ### 2.运行游戏
-python eaddor.py
+`python eaddor.py`
 ### 3. 操作按键
 移动：W A S D 或 键盘方向键 ↑ ↓ ← →
 重开本局：按 R 键
@@ -31,7 +30,7 @@ python eaddor.py
 ## 五、 测试方式与结果
 为了保证迷宫设计的合理性，项目自带了一个连通性测试文件 test_maze.py。
 测试原理：将迷宫视为二维无向图，从玩家出生点 (1,1) 开始执行 BFS 遍历，统计能到达的所有空地 (0, 2) 的数量，若等于迷宫中的总数，则证明玩家不会漏掉任何一颗豆子。
-python test_maze.py
+`python test_maze.py`
 
 ## 六、 核心实现说明
 BFS 寻路：在 move_black_bean 方法中，利用 collections.deque 实现队列。每次将黑豆周围可通行的格子加入队列，逐层向外扩散，当搜索到玩家坐标时，提取出路径的第一步作为黑豆的下一步动作。
