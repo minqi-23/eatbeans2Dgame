@@ -17,3 +17,5 @@
 2. 在终端中安装依赖：
    ```bash
    pip install -r requirements.txt
+3.运行主程序
+  python eaddor.py
